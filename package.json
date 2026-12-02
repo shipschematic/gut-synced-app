@@ -1,0 +1,8 @@
+{
+  "name": "gutsynced-store",
+  "private": true,
+  "scripts": {
+    "artifacts": "node scripts/build-store-artifacts.mjs",
+    "store:sync": "node scripts/sync-store.mjs"
+  }
+}

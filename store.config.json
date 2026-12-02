@@ -1,0 +1,19 @@
+{
+  "offerId": "templates-app-gutsynced",
+  "version": "2.0.0",
+  "free": {
+    "filenames": [
+      "gutsynced-2.0.0-android.apk",
+      "gutsynced-2.0.0-ios-unsigned.zip",
+      "gutsynced-2.0.0-linux-x64.tar.gz",
+      "gutsynced-2.0.0-macos.zip",
+      "gutsynced-2.0.0-windows.zip"
+    ]
+  },
+  "gated": [
+    {
+      "sku": "templates-app-gutsynced-source-usd",
+      "filename": "gutsynced-2.0.0-source.zip"
+    }
+  ]
+}
